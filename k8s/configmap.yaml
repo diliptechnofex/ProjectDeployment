@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: aks-cicd-demo-config
+  namespace: aks-cicd-demo
+data:
+  ASPNETCORE_ENVIRONMENT: Production
+  APP_MESSAGE: Hello from Azure Kubernetes Service

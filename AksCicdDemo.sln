@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AksCicdDemo.Api", "src\AksCicdDemo.Api\AksCicdDemo.Api.csproj", "{3E02FB08-B48B-4A62-A0ED-FF0D7033AA31}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AksCicdDemo.Api.Tests", "tests\AksCicdDemo.Api.Tests\AksCicdDemo.Api.Tests.csproj", "{E1E0F3BE-1542-4E39-B8E2-735C8CF9E388}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E02FB08-B48B-4A62-A0ED-FF0D7033AA31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E02FB08-B48B-4A62-A0ED-FF0D7033AA31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E02FB08-B48B-4A62-A0ED-FF0D7033AA31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E02FB08-B48B-4A62-A0ED-FF0D7033AA31}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E1E0F3BE-1542-4E39-B8E2-735C8CF9E388}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1E0F3BE-1542-4E39-B8E2-735C8CF9E388}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1E0F3BE-1542-4E39-B8E2-735C8CF9E388}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1E0F3BE-1542-4E39-B8E2-735C8CF9E388}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
